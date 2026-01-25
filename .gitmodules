@@ -1,0 +1,6 @@
+[submodule "Chat"]
+	path = Chat
+	url = git@github.com:HarshChavan999/mychat-app.git
+[submodule "TravelAgency/Untitled"]
+	path = TravelAgency/Untitled
+	url = https://github.com/HarshChavan999/Travel-Agency.git
